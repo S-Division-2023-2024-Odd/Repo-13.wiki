@@ -6,3 +6,10 @@
 |4.| Should it have space to hold papers? | It should have proper space to hold papers and should take the paper one after the other without damaging it |Function| 
 |5.| What must be the approximate price of the printer? | The price must not exceed 7K | Constraint |
 |6.| What should be weight of the machine? | It should weigh less than 4kg | Constraint |
+|7.| How do you want its maintainance to be.| Easy to maintain. | Objective |
+|8.| Do you need any indicators?| yes, on/off indicator and ink capacity indicator. |Function | 
+|9.|Do you need any storage facility? |Yes it should store some papers internally.| Function |
+|10.|Which sizes of papers should the printer print?|A3 , A4 , A5|Constraint|
+|11.|Which type of ink do you need?|toner cartridges (powder based ink).|Constraint|
+|12.|Do you need continuous printing?| Yes|Function|
+|13.|Do you need it to do any other work?|Yes for FAX and Scanning|Function|
