@@ -13,7 +13,7 @@
 |11.|Which type of ink do you need?|toner cartridges (powder based ink).|Constraint|
 |12.|Do you need continuous printing?| Yes |Function|
 |13.|Do you need it to do any other work?|Yes for FAX and Scanning |Function|
-|14.|What is the maximum resolution or DPI(dots per inch) it can achieve?|It can range from 600 DPI.| Constraint |
+|14.|What is the maximum resolution or DPI(dots per inch) it can achieve?|The maximum DPI it can achieve is 1200.| Constraint |
 |15.|Is there a warranty or service agreement for the printer?| Yes it has 3 years warranty.| Objective |
 |16.|What types of materials or media can it print on?|It has paper cardstock ,labels, fabric and etc.| Objective |
 |17.|Are there any compatibility issues with the software or files I use?|No issues with the software .| Objective | 
