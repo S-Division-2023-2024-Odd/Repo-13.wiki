@@ -21,3 +21,8 @@
 |19.|Are there any additional features such as stappling or collating,that this machine offers?|Yes it has these features|Function|
 |20.|How does the machine handle duplex printing?|Automatic printing|function|
 |21.|Is there a specific deadline or timeframe for when the machine needs to be operational?|It has no deadline|Objective|
+|22.|Should printer print different colours on a single page ?|Yes it should print different colours |constraint|
+|23.|Does the size of printing machine matters ?|yes , it should be small as it should be compatible |constraint|
+|24.|Does colour accuracy should be high or low ?|yes , it should be high |objective|
+|25.|Does printing machine should print at high speed or low speed ?| It should print at high speed because it should at high volume printing |objective|
+|26.|Does the printing machine require more frequent refills ?| yes because it consumes more ink than black and white printing machine |objective|
