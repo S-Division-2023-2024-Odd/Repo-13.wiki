@@ -1,3 +1,5 @@
+### Problem Definition 
+## 
 | Sl No | Questions | Answer | Objective / Constraint / Function |
 |-----|---------|------|-----------------------------|
 |1.| Which printing method should be applied for the printer? | it must be inkjet printer | Objective | 
