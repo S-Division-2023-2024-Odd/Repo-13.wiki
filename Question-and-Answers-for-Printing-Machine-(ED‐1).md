@@ -17,3 +17,7 @@
 |15.|Is there a warranty or service agreement for the printer?| Yes it has 3 years warranty.| Objective |
 |16.|What types of materials or media can it print on?|It has paper cardstock ,labels, fabric and etc.| Objective |
 |17.|Are there any compatibility issues with the software or files I use?|No issues with the software .| Objective | 
+|18.|How many colours does printing machine can produce?|8 colours|Constraint|
+|19.|Are there any additional features such as stappling or collating,that this machine offers?|Yes it has these features|Function|
+|20.|How does the machine handle duplex printing?|Automatic printing|function|
+|21.|Is there a specific deadline or timeframe for when the machine needs to be operational?|It has no deadline|Objective|
