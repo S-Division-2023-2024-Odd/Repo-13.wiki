@@ -29,3 +29,5 @@ A Printing Machine that prints the given data using different type of connection
 |24.|Does colour accuracy should be high or low ?|yes , it should be high |objective|
 |25.|Does printing machine should print at high speed or low speed ?| It should print at high speed because it should at high volume printing |objective|
 |26.|Does the printing machine require more frequent refills ?| yes because it consumes more ink than black and white printing machine |objective|
+
+## 1.2 srvey
