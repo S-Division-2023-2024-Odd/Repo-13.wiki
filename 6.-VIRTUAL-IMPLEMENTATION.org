@@ -1,4 +1,4 @@
-*  2D Diagram:
+**   2D Diagram:
 
 
 
@@ -13,25 +13,7 @@
 
 
 
-
-## 3D Diagram:
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## Flowchart
+**  3D Diagram:
 
 
 
@@ -48,7 +30,25 @@
 
 
 
-## Circuit Diagram:
+** Flowchart
+
+
+
+
+![WhatsApp Image 2023-11-20 at 20 32 42_8082b544](https://github.com/S-Division-2023-2024-Odd/Repo-13/assets/147537627/3ce33830-9dfa-4956-81f4-b2a9ca620526)
+
+
+
+
+
+
+
+
+
+
+
+
+**  Circuit Diagram:
 
 
 
@@ -65,7 +65,8 @@
 
 
 
-## Bill Of Materials (BOM):
+**  Bill Of Materials (BOM):
+
 | S No |Parts name | Description | Quantity | Fabrication process if required |
 | 1 | Arduino MEGA 2560 | AT2560 | 1 | NA |
 | 2 | Bread board | 170mm*63mm*10mm*| 1 | NA|
