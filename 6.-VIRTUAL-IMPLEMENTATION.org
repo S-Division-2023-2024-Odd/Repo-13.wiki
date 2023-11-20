@@ -77,7 +77,7 @@
 | 8 | Bolts | (M3,7mm),(M3,20mm)| 2,1 | NA |
 | 9 | Acrylic sheet | 2ft*2ft  | 1 | Laser cutting and bending | 
 | 10 | Foam sheet | 1ft*1ft*10mm | 1 | Laser cutting and bending |
-| 11 | Cardboard sheet | 1ft | NA |
+| 11 | Cardboard sheet | 1ft| 1 | NA |
 | 12 | DC Motor | - | 1 | NA |
 | 13 | Servo motor | 28BVJ | 1 | NA | 
 | 14 | Nylon roller | - | 1 | NA | 
