@@ -94,7 +94,8 @@ BILL OF MATERIAL
 |3|Nylon roller|-|1|NA|
 |4|Cardboard sheet|1ft|1|NA|
 |5|Connector Wires|-|1 pack|NA|
-
+|6|Nuts|M4,15mm|12|NA|
+|7|Bolts|(M3,7mm),(M3,20mm)|2,1|NA|
 
 
 
