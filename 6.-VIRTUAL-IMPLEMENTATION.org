@@ -87,7 +87,13 @@ PARTS OF PRINTER
 
 
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-13/assets/147537627/d66e28bf-880f-4b50-8b00-ceafc68d7
-
+BILL OF MATERIAL
+|S NO|PARTS NAME|DESCRIPTION|QUANTITY|FABRICATION PROCESS IF RECQUIRED|
+|1|Acrylic sheet|2ft*2ft|1|Laser cutting and bending|
+|2|Foam sheet|1ft*1ft*10mm|1|Laser cutting and bending|
+|3|Nylon roller|-|1|NA|
+|4|Cardboard sheet|1ft|1|NA|
+|5|Connector Wires|-|1 pack|NA|
 
 
 
